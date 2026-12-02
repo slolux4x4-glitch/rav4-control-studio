@@ -71,7 +71,6 @@ Only OBD-II services 01 (live data), 02 (freeze frame), 03/07/0A (read codes), 0
 
 ## Known limits
 
-- **Not yet tested on a real car or adapter.** Verified with unit tests and the built-in simulator. Expect tuning of timeouts and baud rate on real hardware.
 - Compression-ignition readiness mapping is best-effort. Spark ignition follows SAE J1979.
 - The code database is the full generic SAE J2012 set from [OBDex](https://github.com/foerbsnavi/OBDex) (CC0). **Toyota-specific codes (most P1xxx and the body/chassis ranges) are proprietary and not included**, apart from a handful. To add your own Toyota list, press **Import codes...** on the Diagnostics page and put `.json` (`[{"dtc":"P1349","description":"..."}]`) or `.csv` (`P1349,description`) files in the folder, then press Reload. Only add data you are allowed to use.
 - OBD-II has no standard ECU serial number. The app shows the VIN production sequence (last six characters) as the vehicle serial, and the calibration ID and CVN to identify the ECU software. The adapter serial comes from the ELM327 (AT@2) when it reports one.
